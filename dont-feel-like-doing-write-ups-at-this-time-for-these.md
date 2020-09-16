@@ -1,4 +1,4 @@
-screenshots showing I did it. Links broken until write ups made as this was from a class.
+screenshots showing I did it. Links purposely broken until write ups made as this was from a class.
 
 https://drive.google.com/drive/folders/1RdY-wKX_cuVpqoB5cuIz?usp=sharing
 https://drive.google.com/drive/foldeq8IupDVrJhmVBH_jJVR3SecD5?usp=sharing
