@@ -1,4 +1,4 @@
-### nmap -A -T4 $ip
+### nmap -A -T4 -p- $ip
 ### Apache running
 ### dirb -- bunch of drink names
 ### tried a bunch of names including vm name - /fristi page
